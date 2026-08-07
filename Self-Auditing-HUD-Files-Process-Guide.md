@@ -5,8 +5,6 @@
 **What you need:** HUD Form **9834 Addendum A** (the MOR checklist)  
 **Source:** SAHMA webinar with Anita Mosman  
 
-> **Manager tip:** Walk new hires through this in about 30–40 minutes. Then hand them a real file and the checklist at the end. Learning sticks when they *do* it, not when they only hear it.
-
 ---
 
 ## 1. Why should you care? (the 60-second pitch)
