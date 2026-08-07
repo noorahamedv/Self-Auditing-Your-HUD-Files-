@@ -284,6 +284,3 @@ It’s how you protect residents’ files, the property’s MOR score, and your 
 
 **Start simple:** neat file → signed/dated → Addendum A walk → fix what you find.
 
----
-
-*Training summary from SAHMA webinar content (Anita Mosman). Always follow current HUD handbooks (including 4350.3), HOTMA updates, company policy, and your Contract Administrator.*
